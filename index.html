@@ -1,0 +1,1634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+  @font-face {
+  font-family: octicons-link;
+  src: url(data:font/woff;charset=utf-8;base64,d09GRgABAAAAAAZwABAAAAAACFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABEU0lHAAAGaAAAAAgAAAAIAAAAAUdTVUIAAAZcAAAACgAAAAoAAQAAT1MvMgAAAyQAAABJAAAAYFYEU3RjbWFwAAADcAAAAEUAAACAAJThvmN2dCAAAATkAAAABAAAAAQAAAAAZnBnbQAAA7gAAACyAAABCUM+8IhnYXNwAAAGTAAAABAAAAAQABoAI2dseWYAAAFsAAABPAAAAZwcEq9taGVhZAAAAsgAAAA0AAAANgh4a91oaGVhAAADCAAAABoAAAAkCA8DRGhtdHgAAAL8AAAADAAAAAwGAACfbG9jYQAAAsAAAAAIAAAACABiATBtYXhwAAACqAAAABgAAAAgAA8ASm5hbWUAAAToAAABQgAAAlXu73sOcG9zdAAABiwAAAAeAAAAME3QpOBwcmVwAAAEbAAAAHYAAAB/aFGpk3jaTY6xa8JAGMW/O62BDi0tJLYQincXEypYIiGJjSgHniQ6umTsUEyLm5BV6NDBP8Tpts6F0v+k/0an2i+itHDw3v2+9+DBKTzsJNnWJNTgHEy4BgG3EMI9DCEDOGEXzDADU5hBKMIgNPZqoD3SilVaXZCER3/I7AtxEJLtzzuZfI+VVkprxTlXShWKb3TBecG11rwoNlmmn1P2WYcJczl32etSpKnziC7lQyWe1smVPy/Lt7Kc+0vWY/gAgIIEqAN9we0pwKXreiMasxvabDQMM4riO+qxM2ogwDGOZTXxwxDiycQIcoYFBLj5K3EIaSctAq2kTYiw+ymhce7vwM9jSqO8JyVd5RH9gyTt2+J/yUmYlIR0s04n6+7Vm1ozezUeLEaUjhaDSuXHwVRgvLJn1tQ7xiuVv/ocTRF42mNgZGBgYGbwZOBiAAFGJBIMAAizAFoAAABiAGIAznjaY2BkYGAA4in8zwXi+W2+MjCzMIDApSwvXzC97Z4Ig8N/BxYGZgcgl52BCSQKAA3jCV8CAABfAAAAAAQAAEB42mNgZGBg4f3vACQZQABIMjKgAmYAKEgBXgAAeNpjYGY6wTiBgZWBg2kmUxoDA4MPhGZMYzBi1AHygVLYQUCaawqDA4PChxhmh/8ODDEsvAwHgMKMIDnGL0x7gJQCAwMAJd4MFwAAAHjaY2BgYGaA4DAGRgYQkAHyGMF8NgYrIM3JIAGVYYDT+AEjAwuDFpBmA9KMDEwMCh9i/v8H8sH0/4dQc1iAmAkALaUKLgAAAHjaTY9LDsIgEIbtgqHUPpDi3gPoBVyRTmTddOmqTXThEXqrob2gQ1FjwpDvfwCBdmdXC5AVKFu3e5MfNFJ29KTQT48Ob9/lqYwOGZxeUelN2U2R6+cArgtCJpauW7UQBqnFkUsjAY/kOU1cP+DAgvxwn1chZDwUbd6CFimGXwzwF6tPbFIcjEl+vvmM/byA48e6tWrKArm4ZJlCbdsrxksL1AwWn/yBSJKpYbq8AXaaTb8AAHja28jAwOC00ZrBeQNDQOWO//sdBBgYGRiYWYAEELEwMTE4uzo5Zzo5b2BxdnFOcALxNjA6b2ByTswC8jYwg0VlNuoCTWAMqNzMzsoK1rEhNqByEyerg5PMJlYuVueETKcd/89uBpnpvIEVomeHLoMsAAe1Id4AAAAAAAB42oWQT07CQBTGv0JBhagk7HQzKxca2sJCE1hDt4QF+9JOS0nbaaYDCQfwCJ7Au3AHj+LO13FMmm6cl7785vven0kBjHCBhfpYuNa5Ph1c0e2Xu3jEvWG7UdPDLZ4N92nOm+EBXuAbHmIMSRMs+4aUEd4Nd3CHD8NdvOLTsA2GL8M9PODbcL+hD7C1xoaHeLJSEao0FEW14ckxC+TU8TxvsY6X0eLPmRhry2WVioLpkrbp84LLQPGI7c6sOiUzpWIWS5GzlSgUzzLBSikOPFTOXqly7rqx0Z1Q5BAIoZBSFihQYQOOBEdkCOgXTOHA07HAGjGWiIjaPZNW13/+lm6S9FT7rLHFJ6fQbkATOG1j2OFMucKJJsxIVfQORl+9Jyda6Sl1dUYhSCm1dyClfoeDve4qMYdLEbfqHf3O/AdDumsjAAB42mNgYoAAZQYjBmyAGYQZmdhL8zLdDEydARfoAqIAAAABAAMABwAKABMAB///AA8AAQAAAAAAAAAAAAAAAAABAAAAAA==) format('woff');
+}
+
+.markdown-body .octicon {
+  display: inline-block;
+  fill: currentColor;
+  vertical-align: text-bottom;
+}
+
+.markdown-body .anchor {
+  float: left;
+  line-height: 1;
+  margin-left: -20px;
+  padding-right: 4px;
+}
+
+.markdown-body .anchor:focus {
+  outline: none;
+}
+
+.markdown-body h1 .octicon-link,
+.markdown-body h2 .octicon-link,
+.markdown-body h3 .octicon-link,
+.markdown-body h4 .octicon-link,
+.markdown-body h5 .octicon-link,
+.markdown-body h6 .octicon-link {
+  color: #1b1f23;
+  vertical-align: middle;
+  visibility: hidden;
+}
+
+.markdown-body h1:hover .anchor,
+.markdown-body h2:hover .anchor,
+.markdown-body h3:hover .anchor,
+.markdown-body h4:hover .anchor,
+.markdown-body h5:hover .anchor,
+.markdown-body h6:hover .anchor {
+  text-decoration: none;
+}
+
+.markdown-body h1:hover .anchor .octicon-link,
+.markdown-body h2:hover .anchor .octicon-link,
+.markdown-body h3:hover .anchor .octicon-link,
+.markdown-body h4:hover .anchor .octicon-link,
+.markdown-body h5:hover .anchor .octicon-link,
+.markdown-body h6:hover .anchor .octicon-link {
+  visibility: visible;
+}
+
+.markdown-body {
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  color: #24292e;
+  line-height: 1.5;
+  font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol;
+  font-size: 16px;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+
+.markdown-body .pl-c {
+  color: #6a737d;
+}
+
+.markdown-body .pl-c1,
+.markdown-body .pl-s .pl-v {
+  color: #005cc5;
+}
+
+.markdown-body .pl-e,
+.markdown-body .pl-en {
+  color: #6f42c1;
+}
+
+.markdown-body .pl-s .pl-s1,
+.markdown-body .pl-smi {
+  color: #24292e;
+}
+
+.markdown-body .pl-ent {
+  color: #22863a;
+}
+
+.markdown-body .pl-k {
+  color: #d73a49;
+}
+
+.markdown-body .pl-pds,
+.markdown-body .pl-s,
+.markdown-body .pl-s .pl-pse .pl-s1,
+.markdown-body .pl-sr,
+.markdown-body .pl-sr .pl-cce,
+.markdown-body .pl-sr .pl-sra,
+.markdown-body .pl-sr .pl-sre {
+  color: #032f62;
+}
+
+.markdown-body .pl-smw,
+.markdown-body .pl-v {
+  color: #e36209;
+}
+
+.markdown-body .pl-bu {
+  color: #b31d28;
+}
+
+.markdown-body .pl-ii {
+  background-color: #b31d28;
+  color: #fafbfc;
+}
+
+.markdown-body .pl-c2 {
+  background-color: #d73a49;
+  color: #fafbfc;
+}
+
+.markdown-body .pl-c2:before {
+  content: "^M";
+}
+
+.markdown-body .pl-sr .pl-cce {
+  color: #22863a;
+  font-weight: 700;
+}
+
+.markdown-body .pl-ml {
+  color: #735c0f;
+}
+
+.markdown-body .pl-mh,
+.markdown-body .pl-mh .pl-en,
+.markdown-body .pl-ms {
+  color: #005cc5;
+  font-weight: 700;
+}
+
+.markdown-body .pl-mi {
+  color: #24292e;
+  font-style: italic;
+}
+
+.markdown-body .pl-mb {
+  color: #24292e;
+  font-weight: 700;
+}
+
+.markdown-body .pl-md {
+  background-color: #ffeef0;
+  color: #b31d28;
+}
+
+.markdown-body .pl-mi1 {
+  background-color: #f0fff4;
+  color: #22863a;
+}
+
+.markdown-body .pl-mc {
+  background-color: #ffebda;
+  color: #e36209;
+}
+
+.markdown-body .pl-mi2 {
+  background-color: #005cc5;
+  color: #f6f8fa;
+}
+
+.markdown-body .pl-mdr {
+  color: #6f42c1;
+  font-weight: 700;
+}
+
+.markdown-body .pl-ba {
+  color: #586069;
+}
+
+.markdown-body .pl-sg {
+  color: #959da5;
+}
+
+.markdown-body .pl-corl {
+  color: #032f62;
+  text-decoration: underline;
+}
+
+.markdown-body details {
+  display: block;
+}
+
+.markdown-body summary {
+  display: list-item;
+}
+
+.markdown-body a {
+  background-color: transparent;
+}
+
+.markdown-body a:active,
+.markdown-body a:hover {
+  outline-width: 0;
+}
+
+.markdown-body strong {
+  font-weight: inherit;
+  font-weight: bolder;
+}
+
+.markdown-body h1 {
+  font-size: 2em;
+  margin: .67em 0;
+}
+
+.markdown-body img {
+  border-style: none;
+}
+
+.markdown-body code,
+.markdown-body kbd,
+.markdown-body pre {
+  font-family: monospace,monospace;
+  font-size: 1em;
+}
+
+.markdown-body hr {
+  box-sizing: content-box;
+  height: 0;
+  overflow: visible;
+}
+
+.markdown-body input {
+  font: inherit;
+  margin: 0;
+}
+
+.markdown-body input {
+  overflow: visible;
+}
+
+.markdown-body [type=checkbox] {
+  box-sizing: border-box;
+  padding: 0;
+}
+
+.markdown-body * {
+  box-sizing: border-box;
+}
+
+.markdown-body input {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.markdown-body a {
+  color: #0366d6;
+  text-decoration: none;
+}
+
+.markdown-body a:hover {
+  text-decoration: underline;
+}
+
+.markdown-body strong {
+  font-weight: 600;
+}
+
+.markdown-body hr {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #dfe2e5;
+  height: 0;
+  margin: 15px 0;
+  overflow: hidden;
+}
+
+.markdown-body hr:before {
+  content: "";
+  display: table;
+}
+
+.markdown-body hr:after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.markdown-body td,
+.markdown-body th {
+  padding: 0;
+}
+
+.markdown-body details summary {
+  cursor: pointer;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.markdown-body h1 {
+  font-size: 32px;
+}
+
+.markdown-body h1,
+.markdown-body h2 {
+  font-weight: 600;
+}
+
+.markdown-body h2 {
+  font-size: 24px;
+}
+
+.markdown-body h3 {
+  font-size: 20px;
+}
+
+.markdown-body h3,
+.markdown-body h4 {
+  font-weight: 600;
+}
+
+.markdown-body h4 {
+  font-size: 16px;
+}
+
+.markdown-body h5 {
+  font-size: 14px;
+}
+
+.markdown-body h5,
+.markdown-body h6 {
+  font-weight: 600;
+}
+
+.markdown-body h6 {
+  font-size: 12px;
+}
+
+.markdown-body p {
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+.markdown-body blockquote {
+  margin: 0;
+}
+
+.markdown-body ol,
+.markdown-body ul {
+  margin-bottom: 0;
+  margin-top: 0;
+  padding-left: 0;
+}
+
+.markdown-body ol ol,
+.markdown-body ul ol {
+  list-style-type: lower-roman;
+}
+
+.markdown-body ol ol ol,
+.markdown-body ol ul ol,
+.markdown-body ul ol ol,
+.markdown-body ul ul ol {
+  list-style-type: lower-alpha;
+}
+
+.markdown-body dd {
+  margin-left: 0;
+}
+
+.markdown-body code,
+.markdown-body pre {
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 12px;
+}
+
+.markdown-body pre {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.markdown-body input::-webkit-inner-spin-button,
+.markdown-body input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+
+.markdown-body .border {
+  border: 1px solid #e1e4e8!important;
+}
+
+.markdown-body .border-0 {
+  border: 0!important;
+}
+
+.markdown-body .border-bottom {
+  border-bottom: 1px solid #e1e4e8!important;
+}
+
+.markdown-body .rounded-1 {
+  border-radius: 3px!important;
+}
+
+.markdown-body .bg-white {
+  background-color: #fff!important;
+}
+
+.markdown-body .bg-gray-light {
+  background-color: #fafbfc!important;
+}
+
+.markdown-body .text-gray-light {
+  color: #6a737d!important;
+}
+
+.markdown-body .mb-0 {
+  margin-bottom: 0!important;
+}
+
+.markdown-body .my-2 {
+  margin-bottom: 8px!important;
+  margin-top: 8px!important;
+}
+
+.markdown-body .pl-0 {
+  padding-left: 0!important;
+}
+
+.markdown-body .py-0 {
+  padding-bottom: 0!important;
+  padding-top: 0!important;
+}
+
+.markdown-body .pl-1 {
+  padding-left: 4px!important;
+}
+
+.markdown-body .pl-2 {
+  padding-left: 8px!important;
+}
+
+.markdown-body .py-2 {
+  padding-bottom: 8px!important;
+  padding-top: 8px!important;
+}
+
+.markdown-body .pl-3,
+.markdown-body .px-3 {
+  padding-left: 16px!important;
+}
+
+.markdown-body .px-3 {
+  padding-right: 16px!important;
+}
+
+.markdown-body .pl-4 {
+  padding-left: 24px!important;
+}
+
+.markdown-body .pl-5 {
+  padding-left: 32px!important;
+}
+
+.markdown-body .pl-6 {
+  padding-left: 40px!important;
+}
+
+.markdown-body .f6 {
+  font-size: 12px!important;
+}
+
+.markdown-body .lh-condensed {
+  line-height: 1.25!important;
+}
+
+.markdown-body .text-bold {
+  font-weight: 600!important;
+}
+
+.markdown-body:before {
+  content: "";
+  display: table;
+}
+
+.markdown-body:after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+.markdown-body>:first-child {
+  margin-top: 0!important;
+}
+
+.markdown-body>:last-child {
+  margin-bottom: 0!important;
+}
+
+.markdown-body a:not([href]) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.markdown-body blockquote,
+.markdown-body dl,
+.markdown-body ol,
+.markdown-body p,
+.markdown-body pre,
+.markdown-body table,
+.markdown-body ul {
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+
+.markdown-body hr {
+  background-color: #e1e4e8;
+  border: 0;
+  height: .25em;
+  margin: 24px 0;
+  padding: 0;
+}
+
+.markdown-body blockquote {
+  border-left: .25em solid #dfe2e5;
+  color: #6a737d;
+  padding: 0 1em;
+}
+
+.markdown-body blockquote>:first-child {
+  margin-top: 0;
+}
+
+.markdown-body blockquote>:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-body kbd {
+  background-color: #fafbfc;
+  border: 1px solid #c6cbd1;
+  border-bottom-color: #959da5;
+  border-radius: 3px;
+  box-shadow: inset 0 -1px 0 #959da5;
+  color: #444d56;
+  display: inline-block;
+  font-size: 11px;
+  line-height: 10px;
+  padding: 3px 5px;
+  vertical-align: middle;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 16px;
+  margin-top: 24px;
+}
+
+.markdown-body h1 {
+  font-size: 2em;
+}
+
+.markdown-body h1,
+.markdown-body h2 {
+  border-bottom: 1px solid #eaecef;
+  padding-bottom: .3em;
+}
+
+.markdown-body h2 {
+  font-size: 1.5em;
+}
+
+.markdown-body h3 {
+  font-size: 1.25em;
+}
+
+.markdown-body h4 {
+  font-size: 1em;
+}
+
+.markdown-body h5 {
+  font-size: .875em;
+}
+
+.markdown-body h6 {
+  color: #6a737d;
+  font-size: .85em;
+}
+
+.markdown-body ol,
+.markdown-body ul {
+  padding-left: 2em;
+}
+
+.markdown-body ol ol,
+.markdown-body ol ul,
+.markdown-body ul ol,
+.markdown-body ul ul {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.markdown-body li {
+  word-wrap: break-all;
+}
+
+.markdown-body li>p {
+  margin-top: 16px;
+}
+
+.markdown-body li+li {
+  margin-top: .25em;
+}
+
+.markdown-body dl {
+  padding: 0;
+}
+
+.markdown-body dl dt {
+  font-size: 1em;
+  font-style: italic;
+  font-weight: 600;
+  margin-top: 16px;
+  padding: 0;
+}
+
+.markdown-body dl dd {
+  margin-bottom: 16px;
+  padding: 0 16px;
+}
+
+.markdown-body table {
+  display: block;
+  overflow: auto;
+  width: 100%;
+}
+
+.markdown-body table th {
+  font-weight: 600;
+}
+
+.markdown-body table td,
+.markdown-body table th {
+  border: 1px solid #dfe2e5;
+  padding: 6px 13px;
+}
+
+.markdown-body table tr {
+  background-color: #fff;
+  border-top: 1px solid #c6cbd1;
+}
+
+.markdown-body table tr:nth-child(2n) {
+  background-color: #f6f8fa;
+}
+
+.markdown-body img {
+  background-color: #fff;
+  box-sizing: content-box;
+  max-width: 100%;
+}
+
+.markdown-body img[align=right] {
+  padding-left: 20px;
+}
+
+.markdown-body img[align=left] {
+  padding-right: 20px;
+}
+
+.markdown-body code {
+  background-color: rgba(27,31,35,.05);
+  border-radius: 3px;
+  font-size: 85%;
+  margin: 0;
+  padding: .2em .4em;
+}
+
+.markdown-body pre {
+  word-wrap: normal;
+}
+
+.markdown-body pre>code {
+  background: transparent;
+  border: 0;
+  font-size: 100%;
+  margin: 0;
+  padding: 0;
+  white-space: pre;
+  word-break: normal;
+}
+
+.markdown-body .highlight {
+  margin-bottom: 16px;
+}
+
+.markdown-body .highlight pre {
+  margin-bottom: 0;
+  word-break: normal;
+}
+
+.markdown-body .highlight pre,
+.markdown-body pre {
+  background-color: #f6f8fa;
+  border-radius: 3px;
+  font-size: 85%;
+  line-height: 1.45;
+  overflow: auto;
+  padding: 16px;
+}
+
+.markdown-body pre code {
+  background-color: transparent;
+  border: 0;
+  display: inline;
+  line-height: inherit;
+  margin: 0;
+  max-width: auto;
+  overflow: visible;
+  padding: 0;
+  word-wrap: normal;
+}
+
+.markdown-body .commit-tease-sha {
+  color: #444d56;
+  display: inline-block;
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 90%;
+}
+
+.markdown-body .blob-wrapper {
+  border-bottom-left-radius: 3px;
+  border-bottom-right-radius: 3px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.markdown-body .blob-wrapper-embedded {
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.markdown-body .blob-num {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  color: rgba(27,31,35,.3);
+  cursor: pointer;
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 12px;
+  line-height: 20px;
+  min-width: 50px;
+  padding-left: 10px;
+  padding-right: 10px;
+  text-align: right;
+  user-select: none;
+  vertical-align: top;
+  white-space: nowrap;
+  width: 1%;
+}
+
+.markdown-body .blob-num:hover {
+  color: rgba(27,31,35,.6);
+}
+
+.markdown-body .blob-num:before {
+  content: attr(data-line-number);
+}
+
+.markdown-body .blob-code {
+  line-height: 20px;
+  padding-left: 10px;
+  padding-right: 10px;
+  position: relative;
+  vertical-align: top;
+}
+
+.markdown-body .blob-code-inner {
+  color: #24292e;
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 12px;
+  overflow: visible;
+  white-space: pre;
+  word-wrap: normal;
+}
+
+.markdown-body .pl-token.active,
+.markdown-body .pl-token:hover {
+  background: #ffea7f;
+  cursor: pointer;
+}
+
+.markdown-body kbd {
+  background-color: #fafbfc;
+  border: 1px solid #d1d5da;
+  border-bottom-color: #c6cbd1;
+  border-radius: 3px;
+  box-shadow: inset 0 -1px 0 #c6cbd1;
+  color: #444d56;
+  display: inline-block;
+  font: 11px SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  line-height: 10px;
+  padding: 3px 5px;
+  vertical-align: middle;
+}
+
+.markdown-body :checked+.radio-label {
+  border-color: #0366d6;
+  position: relative;
+  z-index: 1;
+}
+
+.markdown-body .tab-size[data-tab-size="1"] {
+  -moz-tab-size: 1;
+  tab-size: 1;
+}
+
+.markdown-body .tab-size[data-tab-size="2"] {
+  -moz-tab-size: 2;
+  tab-size: 2;
+}
+
+.markdown-body .tab-size[data-tab-size="3"] {
+  -moz-tab-size: 3;
+  tab-size: 3;
+}
+
+.markdown-body .tab-size[data-tab-size="4"] {
+  -moz-tab-size: 4;
+  tab-size: 4;
+}
+
+.markdown-body .tab-size[data-tab-size="5"] {
+  -moz-tab-size: 5;
+  tab-size: 5;
+}
+
+.markdown-body .tab-size[data-tab-size="6"] {
+  -moz-tab-size: 6;
+  tab-size: 6;
+}
+
+.markdown-body .tab-size[data-tab-size="7"] {
+  -moz-tab-size: 7;
+  tab-size: 7;
+}
+
+.markdown-body .tab-size[data-tab-size="8"] {
+  -moz-tab-size: 8;
+  tab-size: 8;
+}
+
+.markdown-body .tab-size[data-tab-size="9"] {
+  -moz-tab-size: 9;
+  tab-size: 9;
+}
+
+.markdown-body .tab-size[data-tab-size="10"] {
+  -moz-tab-size: 10;
+  tab-size: 10;
+}
+
+.markdown-body .tab-size[data-tab-size="11"] {
+  -moz-tab-size: 11;
+  tab-size: 11;
+}
+
+.markdown-body .tab-size[data-tab-size="12"] {
+  -moz-tab-size: 12;
+  tab-size: 12;
+}
+
+.markdown-body .task-list-item {
+  list-style-type: none;
+}
+
+.markdown-body .task-list-item+.task-list-item {
+  margin-top: 3px;
+}
+
+.markdown-body .task-list-item input {
+  margin: 0 .2em .25em -1.6em;
+  vertical-align: middle;
+}
+
+.markdown-body hr {
+  border-bottom-color: #eee;
+}
+
+.markdown-body .pl-0 {
+  padding-left: 0!important;
+}
+
+.markdown-body .pl-1 {
+  padding-left: 4px!important;
+}
+
+.markdown-body .pl-2 {
+  padding-left: 8px!important;
+}
+
+.markdown-body .pl-3 {
+  padding-left: 16px!important;
+}
+
+.markdown-body .pl-4 {
+  padding-left: 24px!important;
+}
+
+.markdown-body .pl-5 {
+  padding-left: 32px!important;
+}
+
+.markdown-body .pl-6 {
+  padding-left: 40px!important;
+}
+
+.markdown-body .pl-7 {
+  padding-left: 48px!important;
+}
+
+.markdown-body .pl-8 {
+  padding-left: 64px!important;
+}
+
+.markdown-body .pl-9 {
+  padding-left: 80px!important;
+}
+
+.markdown-body .pl-10 {
+  padding-left: 96px!important;
+}
+
+.markdown-body .pl-11 {
+  padding-left: 112px!important;
+}
+
+.markdown-body .pl-12 {
+  padding-left: 128px!important;
+}
+
+/*# sourceURL=webpack://./node_modules/github-markdown-css/github-markdown.css */
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL25vZGVfbW9kdWxlcy9naXRodWItbWFya2Rvd24tY3NzL2dpdGh1Yi1tYXJrZG93bi5jc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRSwwQkFBMEI7RUFDMUIsMkRBQXF0RTtBQUN2dEU7O0FBRUE7RUFDRSxxQkFBcUI7RUFDckIsa0JBQWtCO0VBQ2xCLDJCQUEyQjtBQUM3Qjs7QUFFQTtFQUNFLFdBQVc7RUFDWCxjQUFjO0VBQ2Qsa0JBQWtCO0VBQ2xCLGtCQUFrQjtBQUNwQjs7QUFFQTtFQUNFLGFBQWE7QUFDZjs7QUFFQTs7Ozs7O0VBTUUsY0FBYztFQUNkLHNCQUFzQjtFQUN0QixrQkFBa0I7QUFDcEI7O0FBRUE7Ozs7OztFQU1FLHFCQUFxQjtBQUN2Qjs7QUFFQTs7Ozs7O0VBTUUsbUJBQW1CO0FBQ3JCOztBQUVBO0VBQ0UsMEJBQTBCO0VBQzFCLDhCQUE4QjtFQUM5QixjQUFjO0VBQ2QsZ0JBQWdCO0VBQ2hCLGtJQUFrSTtFQUNsSSxlQUFlO0VBQ2YsZ0JBQWdCO0VBQ2hCLHFCQUFxQjtBQUN2Qjs7QUFFQTtFQUNFLGNBQWM7QUFDaEI7O0FBRUE7O0VBRUUsY0FBYztBQUNoQjs7QUFFQTs7RUFFRSxjQUFjO0FBQ2hCOztBQUVBOztFQUVFLGNBQWM7QUFDaEI7O0FBRUE7RUFDRSxjQUFjO0FBQ2hCOztBQUVBO0VBQ0UsY0FBYztBQUNoQjs7QUFFQTs7Ozs7OztFQU9FLGNBQWM7QUFDaEI7O0FBRUE7O0VBRUUsY0FBYztBQUNoQjs7QUFFQTtFQUNFLGNBQWM7QUFDaEI7O0FBRUE7RUFDRSx5QkFBeUI7RUFDekIsY0FBYztBQUNoQjs7QUFFQTtFQUNFLHlCQUF5QjtFQUN6QixjQUFjO0FBQ2hCOztBQUVBO0VBQ0UsYUFBYTtBQUNmOztBQUVBO0VBQ0UsY0FBYztFQUNkLGdCQUFnQjtBQUNsQjs7QUFFQTtFQUNFLGNBQWM7QUFDaEI7O0FBRUE7OztFQUdFLGNBQWM7RUFDZCxnQkFBZ0I7QUFDbEI7O0FBRUE7RUFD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 */
+  </style>
+  <style>
+  /**
+ * prism.js default theme for JavaScript, CSS and HTML
+ * Based on dabblet (http://dabblet.com)
+ * @author Lea Verou
+ */
+
+code[class*="language-"],
+pre[class*="language-"] {
+	color: black;
+	background: none;
+	text-shadow: 0 1px white;
+	font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+	font-size: 1em;
+	text-align: left;
+	white-space: pre;
+	word-spacing: normal;
+	word-break: normal;
+	word-wrap: normal;
+	line-height: 1.5;
+
+	-moz-tab-size: 4;
+	-o-tab-size: 4;
+	tab-size: 4;
+
+	-webkit-hyphens: none;
+	-moz-hyphens: none;
+	-ms-hyphens: none;
+	hyphens: none;
+}
+
+pre[class*="language-"]::-moz-selection, pre[class*="language-"] ::-moz-selection,
+code[class*="language-"]::-moz-selection, code[class*="language-"] ::-moz-selection {
+	text-shadow: none;
+	background: #b3d4fc;
+}
+
+pre[class*="language-"]::selection, pre[class*="language-"] ::selection,
+code[class*="language-"]::selection, code[class*="language-"] ::selection {
+	text-shadow: none;
+	background: #b3d4fc;
+}
+
+@media print {
+	code[class*="language-"],
+	pre[class*="language-"] {
+		text-shadow: none;
+	}
+}
+
+/* Code blocks */
+pre[class*="language-"] {
+	padding: 1em;
+	margin: .5em 0;
+	overflow: auto;
+}
+
+:not(pre) > code[class*="language-"],
+pre[class*="language-"] {
+	background: #f5f2f0;
+}
+
+/* Inline code */
+:not(pre) > code[class*="language-"] {
+	padding: .1em;
+	border-radius: .3em;
+	white-space: normal;
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+	color: slategray;
+}
+
+.token.punctuation {
+	color: #999;
+}
+
+.token.namespace {
+	opacity: .7;
+}
+
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol,
+.token.deleted {
+	color: #905;
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.inserted {
+	color: #690;
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string,
+.style .token.string {
+	color: #9a6e3a;
+	/* This background color was intended by the author of this theme. */
+	background: hsla(0, 0%, 100%, .5);
+}
+
+.token.atrule,
+.token.attr-value,
+.token.keyword {
+	color: #07a;
+}
+
+.token.function,
+.token.class-name {
+	color: #DD4A68;
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+	color: #e90;
+}
+
+.token.important,
+.token.bold {
+	font-weight: bold;
+}
+.token.italic {
+	font-style: italic;
+}
+
+.token.entity {
+	cursor: help;
+}
+
+/*# sourceURL=webpack://./node_modules/prismjs/themes/prism.css */
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL25vZGVfbW9kdWxlcy9wcmlzbWpzL3RoZW1lcy9wcmlzbS5jc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7Ozs7RUFJRTs7QUFFRjs7Q0FFQyxZQUFZO0NBQ1osZ0JBQWdCO0NBQ2hCLHdCQUF3QjtDQUN4QixzRUFBc0U7Q0FDdEUsY0FBYztDQUNkLGdCQUFnQjtDQUNoQixnQkFBZ0I7Q0FDaEIsb0JBQW9CO0NBQ3BCLGtCQUFrQjtDQUNsQixpQkFBaUI7Q0FDakIsZ0JBQWdCOztDQUVoQixnQkFBZ0I7Q0FDaEIsY0FBYztDQUNkLFdBQVc7O0NBRVgscUJBQXFCO0NBQ3JCLGtCQUFrQjtDQUNsQixpQkFBaUI7Q0FDakIsYUFBYTtBQUNkOztBQUVBOztDQUVDLGlCQUFpQjtDQUNqQixtQkFBbUI7QUFDcEI7O0FBRUE7O0NBRUMsaUJBQWlCO0NBQ2pCLG1CQUFtQjtBQUNwQjs7QUFFQTtDQUNDOztFQUVDLGlCQUFpQjtDQUNsQjtBQUNEOztBQUVBLGdCQUFnQjtBQUNoQjtDQUNDLFlBQVk7Q0FDWixjQUFjO0NBQ2QsY0FBYztBQUNmOztBQUVBOztDQUVDLG1CQUFtQjtBQUNwQjs7QUFFQSxnQkFBZ0I7QUFDaEI7Q0FDQyxhQUFhO0NBQ2IsbUJBQW1CO0NBQ25CLG1CQUFtQjtBQUNwQjs7QUFFQTs7OztDQUlDLGdCQUFnQjtBQUNqQjs7QUFFQTtDQUNDLFdBQVc7QUFDWjs7QUFFQTtDQUNDLFdBQVc7QUFDWjs7QUFFQTs7Ozs7OztDQU9DLFdBQVc7QUFDWjs7QUFFQTs7Ozs7O0NBTUMsV0FBVztBQUNaOztBQUVBOzs7OztDQUtDLGNBQWM7Q0FDZCxvRUFBb0U7Q0FDcEUsaUNBQWlDO0FBQ2xDOztBQUVBOzs7Q0FHQyxXQUFXO0FBQ1o7O0FBRUE7O0NBRUMsY0FBYztBQUNmOztBQUVBOzs7Q0FHQyxXQUFXO0FBQ1o7O0FBRUE7O0NBRUMsaUJBQWlCO0FBQ2xCO0FBQ0E7Q0FDQyxrQkFBa0I7QUFDbkI7O0FBRUE7Q0FDQyxZQUFZO0FBQ2IiLCJzb3VyY2VSb290IjoiIn0= */
+  </style>
+  <style>
+  
+  </style>
+  <style>
+    .markdown-body {
+      font-family: -apple-system,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;
+      box-sizing: border-box;
+      min-width: 200px;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 45px;
+    }
+
+    @media not print {
+      .markdown-body {
+        padding: 45px;
+      }
+
+      @media (max-width: 767px) {
+        .markdown-body {
+          padding: 15px;
+        }
+      }
+    }
+
+    .hf-container {
+      color: #24292e;
+      line-height: 1.3;
+    }
+
+    .markdown-body .highlight pre,
+    .markdown-body pre {
+      white-space: pre-wrap;
+    }
+    .markdown-body table {
+      display: table;
+    }
+    .markdown-body img[data-align="center"] {
+      display: block;
+      margin: 0 auto;
+    }
+    .markdown-body img[data-align="right"] {
+      display: block;
+      margin: 0 0 0 auto;
+    }
+    .markdown-body li.task-list-item {
+      list-style-type: none;
+    }
+    .markdown-body li > [type=checkbox] {
+      margin: 0 0 0 -1.3em;
+    }
+    .markdown-body input[type="checkbox"] ~ p {
+      margin-top: 0;
+      display: inline-block;
+    }
+    .markdown-body ol ol,
+    .markdown-body ul ol {
+      list-style-type: decimal;
+    }
+    .markdown-body ol ol ol,
+    .markdown-body ol ul ol,
+    .markdown-body ul ol ol,
+    .markdown-body ul ul ol {
+      list-style-type: decimal;
+    }
+  </style>
+  <style>.markdown-body a.footnote-ref {
+  text-decoration: none;
+}
+
+.footnotes {
+  font-size: .85em;
+  opacity: .8;
+}
+
+.footnotes li[role="doc-endnote"] {
+  position: relative;
+}
+
+.footnotes .footnote-back {
+  position: absolute;
+  font-family: initial;
+  top: .2em;
+  right: 1em;
+  text-decoration: none;
+}
+
+.inline-math.invalid,
+.multiple-math.invalid {
+  color: rgb(255, 105, 105);
+}
+
+.toc-container {
+  width: 100%;
+}
+
+.toc-container .toc-title {
+  font-weight: 700;
+  font-size: 1.2em;
+  margin-bottom: 0;
+}
+
+.toc-container li,
+.toc-container ul,
+.toc-container ul li {
+  list-style: none !important;
+}
+
+.toc-container > ul {
+  padding-left: 0;
+}
+
+.toc-container ul li span {
+  display : flex;
+}
+
+.toc-container ul li span a {
+  color: inherit;
+  text-decoration: none;
+}
+.toc-container ul li span a:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+.toc-container ul li span span.dots {
+  flex: 1;
+  height: 0.65em;
+  margin: 0 10px;
+  border-bottom: 2px dotted black;
+}
+
+/*# sourceURL=webpack://./src/muya/lib/assets/styles/exportStyle.css */
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL3NyYy9tdXlhL2xpYi9hc3NldHMvc3R5bGVzL2V4cG9ydFN0eWxlLmNzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFLHFCQUFxQjtBQUN2Qjs7QUFFQTtFQUNFLGdCQUFnQjtFQUNoQixXQUFXO0FBQ2I7O0FBRUE7RUFDRSxrQkFBa0I7QUFDcEI7O0FBRUE7RUFDRSxrQkFBa0I7RUFDbEIsb0JBQW9CO0VBQ3BCLFNBQVM7RUFDVCxVQUFVO0VBQ1YscUJBQXFCO0FBQ3ZCOztBQUVBOztFQUVFLHlCQUF5QjtBQUMzQjs7QUFFQTtFQUNFLFdBQVc7QUFDYjs7QUFFQTtFQUNFLGdCQUFnQjtFQUNoQixnQkFBZ0I7RUFDaEIsZ0JBQWdCO0FBQ2xCOztBQUVBOzs7RUFHRSwyQkFBMkI7QUFDN0I7O0FBRUE7RUFDRSxlQUFlO0FBQ2pCOztBQUVBO0VBQ0UsY0FBYztBQUNoQjs7QUFFQTtFQUNFLGNBQWM7RUFDZCxxQkFBcUI7QUFDdkI7QUFDQTtFQUNFLGNBQWM7RUFDZCxxQkFBcUI7QUFDdkI7O0FBRUE7RUFDRSxPQUFPO0VBQ1AsY0FBYztFQUNkLGNBQWM7RUFDZCwrQkFBK0I7QUFDakMiLCJzb3VyY2VSb290IjoiIn0= */</style>
+  <style>.markdown-body{}pre.front-matter{display:none!important;}</style>
+</head>
+<body>
+  <article class="markdown-body"><h1 class="atx" id="自由之风">自由之风</h1>
+<h3 class="atx" id="波兰不会灭亡">波兰不会灭亡</h3>
+<p><strong>2022年4月3日</strong> 重庆
+这座城市刚刚从疫情的阴霾中走出来，居民楼外的草坪没有人修剪，没过了脚踝。南坪中学的上课铃声再次响起，但是初一（2）班的同学们发现，有人变了。疫情的网课后，确实有许多同学的成绩下滑严重，但是没有像她那样彻底换了个人。</p>
+<p>林野，一名普通学生，成绩中上，平常喜欢和班里其它女生聊天，打羽毛球，唯一有些与众不同的地方就是：一旦她开始干一件事情，就没人能阻止她——当然，那只是停课前的她。
+那段封控的日子里，南坪那间老公寓里发生了什么，只有她自己知道。</p>
+<p>疫情期间的网课除了班上几个学霸听听以外，几乎没人听，大多数人只是把网课软件挂在那里，自己刷刷视频打打游戏，当然，林野也不例外。
+她因为上网课的需要得到了一台旧电脑——那是她父亲的单位用旧淘汰掉的，父亲说：“用来上网课已经够了。”</p>
+<p>父母因为流动管制被困在老家乐山，只有爷爷在家，这让她更加肆无忌惮。</p>
+<p>后来，她迷上了一个名叫《钢铁雄心4》的游戏，原因是看到一个这个游戏的解说视频《如何用波兰破局反杀德苏》，就瞬间被这个游戏多样的策略和缜密的事件树吸引了。她在盗版游戏网站TheByrut下载了游戏，一打开游戏，电脑的风扇就像航空发动机一样，散热口比电吹风还烫。</p>
+<p>那台电脑只有4GB的内存，128GB的老式机械硬盘，和一个i3的CPU，开机要两分钟，打游戏只能玩最低画质，就连运行最新版的Office都肉眼可见的卡。</p>
+<p>在国家选择界面，她选择了那个被夹在两个强国之间的小国——波兰，1936年开局。她试图根据那位UP主的操作完成“反杀”，1939年，德国向波兰宣战，而她国内的稳定度只有23%，战争支持度也只有30%，军队在前线被打得节节败退，不到一个月，华沙陷落。
+一次，两次，三次……她不断回档重来，学会了配置生产线、用科研槽、点决议、用政治顾问、军事学说，但结果无一例外——失败。最长的一次开战后撑了三个月，最短的一次只用了十几天。</p>
+<p>“妈的，英国和法国不是宣战了吗？他们怎么不来帮忙啊！”她崩溃大喊。</p>
+<p>她对二战历史一无所知，只是一心想要让这个开局就死的小国赢一次，直到一个月后，她看到了一个东西叫“模组”。</p>
+<p>“意思就是我做一个模组就可以让波兰变强了吗？”她自言自语，一边找着VScode的下载链接。但是迎接她的不再是简明易懂的图形界面，而是一行行代码。</p>
+<p>看不懂怎么办？查呗。</p>
+<p>不会写怎么办？学呗。</p>
+<p>她建立了一个文档：“poland.txt”，这是她人生中第一个代码文件，不是hello world，而是：<code>ruling_party = neutrality</code></p>
+<p>虽然她打字都打不明白，只能用两根食指在键盘上缓慢寻找下一个键，但她是林野，她一旦开始做一件事情，谁也拦不住。她对完美还有着极致甚至病态的追求，任何一个事件必须具备“合理性”，且在特定时间触发，而且就连文案的标点符号都不允许一点差错。</p>
+<p>这件事情花了她整整三个月才完成，其中添加了国策树的一条新的分支，优化了AI行为，甚至增加了新的领导人。三个月里，她每天工作到凌晨，早上把网课打开回床上继续睡。“我以为这已经是历时最长的项目了。”她在日记兼开发日志中写道。同时，她的打字速度也有了显著进步——现在一分钟能打120个字母。</p>
+<p>这个模组的内容多半是受了爷爷看的抗日战争剧的启发，电视里的游击队员挖地道，炸铁路，收集情报，发无线电。而在林野重置的国策树和决议中就体现了许多的敌后作战元素。</p>
+<p>她满怀期待地把作品上传到创意工坊，命名为《波兰不会灭亡》。</p>
+<p>第一天，没有订阅，她淡淡地说道：“意料之中了。”</p>
+<p>第二天，3个订阅，她笑了一下，说道：”不错，至少有人看。“但是她不知道，YouTube一个主播已经发视频分享了这个模组，他的评价是：”历史合理性方面实在是胡扯，但是质量很高，值得一玩。“</p>
+<p>第三天，654个订阅，她看着那个数字，愣了一下，紧接着从椅子上跳了起来：”啊？？“</p>
+<p>她开始翻看评论，有人说：”你胡扯地有点可爱。“</p>
+<p>一名波兰网友说：”感谢你让我们的国家在虚拟世界中赢了一次。“</p>
+<p>让她印象最深刻的是一名瑞典网友的评论：”你为啥不去Paradox上班？“</p>
+<p>没人知道，在用户名“linwild”背后，只是一个14岁的中国初中生。</p>
+<h2 class="atx" id="自己的游戏：飓风计划">自己的游戏：飓风计划</h2>
+<p>那晚，她躺在床上，脑中闪过一个念头：”Paradox能做游戏，我岂不是也可以？“</p>
+<p>她只有14岁，没有学历，不能去Paradox或者任何一家游戏公司，那就再造一个Paradox。这就是——她想了一个很酷的名字：飓风计划（Project Hurricane）。她起床，摇摇晃晃地走向电脑，新建一个Markdown文档，写下：</p>
+<hr>
+<p><strong>飓风计划 Project Hurricane</strong></p>
+<p><strong>目标：再造一个Paradox。</strong></p>
+<p><strong>行动：制作一个独立游戏，并取得一定热度和玩家群体。</strong></p>
+<p><strong>预算：300元，还有某个叫林野的家伙的那条贱命。</strong></p>
+<p><strong>——2022年3月28日晚</strong></p>
+<hr>
+<p>她拿起手机，打开微信钱包，一看，还有437.23元，于是她动手把文档中的“300元”改成了“437.32元”。之后又回去睡了。</p>
+<p>她花了一上午研究游戏引擎，最终选择了Godot，不是因为它好用，而是因为Unreal带不动，Unity要收费……最后只有一个能用的。她打开那个蓝黑相间的界面，点击“新建项目”，在项目命名框敲下两个字——电波。</p>
+<p>《电波》的初代设计稿是一个3D开放世界游戏，主角是一名在敌占区活动的游击队员”飓风“，她在国家被入侵前只是一名普通的中学生，在她居住的城市被占领后果断投身抵抗活动。她首战告捷，利用平常偷零食练就的静步走，潜入敌军营地，带出了一份军事情报和一把鲁格P08手枪。</p>
+<p>这个游戏的世界观出自林野制作的钢铁雄心4模组《波兰不会灭亡》，是她凭借自己对历史的不懂装懂，硬生生写出了一整条完全在胡扯的世界线。虽然背景是二战时期，但是游戏中出现了许多那时候并不存在的元素，例如地铁站里的电动护栏，飓风的随身听，塑料餐盘，敌军哨兵喝的珍珠奶茶，还有运行命令行系统的早期个人电脑和光碟。后来发现二战里根本没有这些东西，于是她把介绍中的“二战”改成了“平行世界”。”德军“改成“北海帝国”。</p>
+<p>地图是一个超大的开放世界，玩家需要控制主角“飓风”执行各种危险任务，例如获取机密文件，炸毁设施，保护平民等等。飓风的形象设计原型就是林野本人，留着一样的马尾，背着同款背包，还和她穿着同一款风衣。“我想不出来角色的人设应该是什么，所以我干脆把自己做了进去。”她在开发日志中写道。</p>
+<p>她甚至网购了一个二手写字板，用来画贴图。她的建模水平非常差，人物是Makehuman做的，很多复杂的建模都是外包的。</p>
+<p>游戏的demo开工还没有半个月，角色刚刚可以四处走动，奔跑，还有静步走。便传来一个噩耗：学校复课。</p>
+<p>复课第一天就是考试，班主任说：“你们网课有没有认真上，马上见分晓。”</p>
+<p>第一场是语文考试，前面的题目，她直接敷衍了事，甚至古文阅读都懒得做了，但是作文，要求写三百字，她洋洋洒洒写了一千字，密密麻麻的字写到了空着的古文答题区。作文标题是《我眼中的成长》，她描绘了《电波》中的飓风，从一名爱偷吃的小女孩，后来去敌军军营偷情报和设备，顺便顺走一点敌军的巧克力和奶茶，成为了一名真正的游击斗士，在敌占区传递信号和希望……最后，她带领游击队从城内发动起义，配合正规军解放了整座城市。</p>
+<p>考试结果出来了，不出所料，不及格，48分。但是她只是笑了一下，把试卷塞进包里。</p>
+<p>放学路上，几个女生并排走在人行道上，聊得七嘴八舌。</p>
+<p>“我网课全程打农药，连作业都在手机上写。”一人笑得很得意，“你们玩啥？”</p>
+<p>“光遇。”</p>
+<p>“原神。”</p>
+<p>林野脱口而出：“钢铁雄心4。”</p>
+<p>三个人齐刷刷转头看她：“啊？那不是历史课本模拟器吗？你居然能玩那个？”</p>
+<p>“超好玩，我还写了个模组。”</p>
+<p>“模组是啥？皮肤吗？”</p>
+<p>“不，是改游戏内容的。花了我三个月，名字叫《波兰不会灭亡》，Steam上就有。”</p>
+<p>另一人眯着眼打量她：“半年没见你都会敲代码了？真的假的啊。”</p>
+<p>“真的啊。”林野笑了一下，“你们要玩吗？Byrut上有盗版。”</p>
+<p>“算了吧，我宁可看剧。”</p>
+<p>话题很快跑到某个男同学的新发型上，笑声和调侃声此起彼伏。林野没有接话，只是低头踩着地砖的缝走路。</p>
+<p>她一进家门，就看到父亲站在客厅里瞪着她，母亲坐在沙发上看着手机，父亲把手机往桌上一拍：“老实说，你网课有没有好好听！老师说你语文考试古文一道没写，只有48分！”</p>
+<p>“我在写游戏……”她试图解释。</p>
+<p>“写？写什么？写怎么败家吗？你现在最需要写的是练习卷！”母亲怒吼。</p>
+<p>"不……那是能发布的游戏……"林野声音越来越无力。</p>
+<p>“我已经给你报了补习班，电脑还给你爸吧，它只会害了你。“母亲声音放缓，带着一点温柔：”现在先去把试卷错题整理了。“</p>
+<p>解释已经没有意义，她叹了口气，拎上书包转身回房间去了。房门关闭，门”咔哒“一声反锁。父亲对着关上的门大声说：”你今天晚上老老实实地把语文复习了。“</p>
+<p>不久，房间里传来了键盘的敲击声。</p>
+<p>晚上。母亲敲门：”林野，吃饭了！“</p>
+<p>”我把这个桌子的贴图做好就来！“她不假思索地回答道。</p>
+<p>母亲有点着急：”你说你在干什么？我不是让你看错题吗？“</p>
+<p>”我今天不想复习。“林野冷冷地说。</p>
+<p>”老师刚刚打电话说你写的作文的全跑题！让你重写一遍！“门外传来父亲的声音。</p>
+<p>她没有理会，继续低头给贴图上色。</p>
+<h2 class="atx" id="编程社">编程社</h2>
+<p>第二天一早，林野抓了一块面包，没跟父母打招呼就去了学校。第二节课下课，她被班主任老师叫到了办公室。</p>
+<p>老师问她：”听说你现在在自学编程？“</p>
+<p>”对啊。“林野答道。</p>
+<p>”我介绍你去学校的编程社吧，明天下午在初二（4）班，自带电脑。“</p>
+<p>她眼睛一下亮了，想着自己是不是有了一个可以自由创作的环境，乐意帮忙改bug的指导老师，还有一群志同道合的同学们，激动地喊道：”好啊好啊！“</p>
+<p>每周五下午，南坪中学会有两个小时的社团活动时间，学生们在这段时间参加各种兴趣社团。当天晚上，她把电脑塞进包里的时候，父亲问”你干嘛“，她微微一笑：”我进了学校编程社。“</p>
+<p>她背着背包走进编程社的教室里，老师跟她谈话，她没等老师开口就说：”老师，我现在在做一个游戏，剧情冒险那种，学校这边可以提供支持吗？“</p>
+<p>老师的声音礼貌而疏远：”我们这里主要是参加竞赛给中考加分的，游戏项目又加不了分。“</p>
+<p>她怔住了：”啊？“</p>
+<p>老师严肃地说：”那些同学都是要去下个月的CSP竞赛的，你要去的话，就得刷题。“</p>
+<p>林野感到有些失望，但仍不死心，她拿出那台已经贴满贴纸的旧电脑，打开项目给老师看：”老师，这是我的项目……“</p>
+<p>老师打断她：”你的项目确实不错，但是当作兴趣爱好做做就可以了，哦对了，你现在自学到哪里了？“</p>
+<p>”前几天写NPC寻路算法，学了DFS，正在看A*。“</p>
+<p>“你在新学生中算是很棒的了，稍微努努力拿J组一等奖没为题，我现在发你一套题，看看你水平到底怎么样。”</p>
+<p>林野沉默了一瞬，把电脑合上，屏幕的光在盖下去的一刹那从她脸上滑走：”如果这里不能帮我的项目的话，那我还是回德语社吧，起码那里还能教我一门语言，Auf Wiedersehen。“</p>
+<p>她把电脑收进包里，起身离开，几名低头看着屏幕的同学抬头看向她消失在门口。</p>
+<h2 class="atx" id="鸡尾酒">鸡尾酒</h2>
+<p>林野小时候，每当她和母亲一起路过网吧时，母亲总会对她说：“网吧里都是坏人，你去了你也会变成坏人的。”</p>
+<p>她没有反驳，直到这一天——2022年4月18日。</p>
+<p>灭火器在《电波》中不仅是一种工具，还是一种武器：近战高伤害，远程打出致盲效果。她认为，灭火器喷雾必须有真实感，她宁愿删掉灭火器也不愿意使用劣质动画。做这种喷雾效果，最好的方式莫过于使用粒子系统。但是当她按下“烘培”键的时候，电脑先是完全卡死，然后就是蓝屏，试了几次都是这样。</p>
+<p>她尝试偷出父亲的新电脑，但是发现不知道密码，现在要想把这个效果做出来，唯一的方法就是去那个从小被告知是“禁地”的地方——网吧。</p>
+<p>她把耳朵贴在了父母房门，里面传来了两人的呼噜声，确认父母已经入睡。她蹑手蹑脚地装好电脑，推开房门，再轻轻关上房门，迅速冲下楼，骑上自行车向最近的网吧驶去。</p>
+<p>深夜的网吧里弥漫着烟味，呼噜声，交谈声还有键盘敲击声，她走向前台，叫醒网管：“一台i7+32G，两个小时。”</p>
+<p>网管看着眼前这位穿着睡衣的小姑娘：“妹妹，你多大了？”</p>
+<p>“十八。”林野不耐烦地回答：“不是来打游戏的。”</p>
+<p>网管睡眼惺忪，懒得管是不是未成年，指了指一台空着的电脑：“十块钱，靠墙那台。“随后他又瘫在椅子上睡着了。</p>
+<p>林野付了钱，径直走向那台电脑，插入U盘，熟练地打开Blender，按下烘培键——20秒，提示烘培完成。稍作调整后，灭火器的喷雾在空中画出一个刚刚好的弧线。</p>
+<p>“网吧不全是坏人，还有创作者。”她在开发日志中写道。</p>
+<p>走之前，她用自助咖啡机冲了一杯冰美式，又在门口售货机买了一瓶啤酒，站在原地，闭着眼睛咕咚咕咚灌下去，随后摇摇晃晃地跨上了自行车，消失在了夜色中。</p>
+<p>第二天晚上，林野又一次来到了这里，抱着试一试的态度，她在售货机上按下了“伏特加，41%，200ml”，付了十块，然后又用自助咖啡机冲了一杯冰美式。她坐在电脑前，把咖啡和酒倒进玻璃杯里混合，然后眼睛一闭，把玻璃杯里的液体一饮而尽。那味道带着烈酒的辛辣味和咖啡的苦味，她连连咳嗽，感觉全身的血液都加快了，困意全无，于是在灭火器的脚本最后写了一行注释：<code>// Vodka with Americano, never fall asleep in almost 500 years.</code></p>
+<p>她将这个鸡尾酒命名为”游击队“，因为当时她正在写游击队成立相关剧情。</p>
+<p>天空泛起鱼肚白，她把没喝完的半瓶伏特加藏在网吧的某个角落，背上包，跨上自行车，回家假装睡了一晚上。</p>
+<p>现在，夜晚成为了她的主战场，白天睡觉，睡过无趣的课堂时间，晚上再通过伏特加配冰美式的燃料让自己持续工作。后来，那行注释后面又多了一句：<code>// The worst cocktail but the best fuel.</code></p>
+<p>这样的生活持续了两个月，天气逐渐转暖，她的游戏地图一点点变大，占位图一点点被换成最终效果图，剧情任务一点点变长。任何她认为“不自然的现象”都会被大动干戈地修改，即使她知道玩家不可能注意到。</p>
+<p>她的 demo 地图不大——一片城乡结合部，半截生锈的铁路穿过废弃军营，远处的天边始终笼着淡灰色的雾。玩家可以玩上两个小时，从接任务到炸掉那条铁路。</p>
+<p>跟别人的 demo 不一样，她拒绝用任何占位图或临时贴图。每一块墙皮、每一节铁轨都必须是最终品质。别人拿 demo 当预告片，她拿 demo 当成正式发售版的第一章。</p>
+<p>6月1日晚上8点，《电波》demo 上架了 itch.io，限量预售，0.99 美元——约等于一杯便宜的奶茶。</p>
+<p>她在bing上搜索：”itch收款提现全流程“</p>
+<p><em>第一步：注册Paypal，绑定银行卡。</em></p>
+<p>她盯着这句话愣了三秒，猛地一拍大腿：“银行卡……我有吗？”</p>
+<p>十分钟后，房间变成了战场，她打开书柜，一摞练习本散落在床上，一堆没墨的水彩笔被随意倒在地上。她又从床底下拉出几个鞋盒，里面装着杂乱的发票，坏掉的耳机和MP3，还有和一只断了耳的毛绒兔子。她嘟囔着：“不可能啊，我记得去年压岁钱是打到卡里的啊……”</p>
+<p>她又拉开衣柜，把所有衣服的口袋翻了一遍，指尖碰到一块硬邦邦的塑料，她心脏一紧，像捡到宝一样抽出来——一张写着她名字的借记卡，还沾着一块不知道什么时候的糖纸。还有一个更好的消息：这张卡里有过年拿的压岁钱，八百块。</p>
+<p>在Paypal提示“绑定成功”的那一瞬间，她松了口气，一切都在掌控之中。</p>
+<p>那晚，她在电脑前坐了一整晚，不断刷新着网页，期待着有人下载游戏，购买预售……半小时后，下载量从0变成了1。她打开外卖软件，点了一把烤大虾，两把烤牛肉串，一瓶啤酒。</p>
+<p>半小时后，外卖到了，她用了一根长绳子，把外卖从窗口拉了上来。</p>
+<p>“我的最后一个儿童节，”她一手拿着烤虾，嘴角流着辣油，另一手按着WASD，打《电波》的炸铁路任务，小声自言自语：”完全胜利。“</p>
+<p>那晚，她反常地早睡。</p>
+<p>半个月后，预售达到了50份。她兴奋地提现了人生中的第一桶金，扣掉手续费三百多块，在淘宝买了一个新耳机，一本《史蒂夫·乔布斯传》，还剩一百块。</p>
+<p>她心想：“如果他没上完学，那么我这条路就完全走得通，如果那些成功人士没一个不是从名校出身，那么我就做第一个。”</p>
+<p>她花了几个小时速读了整本书，在第一页写下一段话：“我真他妈羡慕乔布斯当时家里人都支持他。”</p>
+<p>那天下午，她回到家，走进房间，像往常一样把书包扔在了窗台上，打开空调，决定先去洗个澡，她嘟囔着：”妈的，热死我了……“</p>
+<p>在她拿着浴巾和换洗衣物走向卫生间时，母亲的手机响了。只见母亲拿起手机，接了电话。</p>
+<p>“喂？王老师……”母亲对着电话说：“……每天都在睡觉？……什么？听写没及格？……哦哦，不好意思啊，我们回去好好教育……”她放下电话：“林野，你给我过来！”</p>
+<p>她放下手上的东西，慵懒地走过去，母亲瞪着她：“老师说你每天上课都在睡觉，你晚上到底拿电脑在做什么？”</p>
+<p>林野有些不耐烦：“我跟你说了N遍了，我在写游戏。”</p>
+<p>”我也跟你说了N遍了！你现在最需要写的是练习册！“母亲的声音带着不容置疑的权威：”就你这水平还能写代码？“</p>
+<p>”我当然能写代码。“她说：”不信我给你看demo，前几天刚完工。“</p>
+<p>”我才不看你写的那些狗屎玩意儿，你看看写游戏的那些人都是些什么人。“母亲此时认为女儿已经走向了不归路，母亲厉声训斥：“专家、博士、名校出来的，你再看看你自己，还在上初一，成绩一塌糊涂……”</p>
+<p>”搞得像你多厉害似的。“林野说，声音中带着不屑，随后头也不回地走向卫生间。此刻，她感到一种解脱感——”我已经想好不按照‘正轨’来了。“</p>
+<p>在水声中，她心中一个计划正在成型，她自言自语着计算：”我感觉还有一个月可以出正式版，如果不上学会更快……“</p>
+<p>”现在微信里还有三百，卡里有九百，加起来一千二……“</p>
+<p>”火车票预算两百，剩下一千……网吧住一个月大概八百块？”</p>
+<p>晚上，她保存好文件，像往常一样拿出了她的黑色书包，她拿出所有课本和练习册，丢在地上，随后把电脑小心地套上塑料气泡膜装进去，又陆续装了几套换洗的衣物，那本《乔布斯传》，一个全新还没有拆封的耳机和两个充电宝。她告诉自己：“明天要打响为了自由的第一枪，今晚一定睡个好觉。”</p>
+<p>她在《乔布斯传》的第一页又加上了一段话：“乔布斯的口味还是太清淡了，不像我喜欢吃重麻重辣。”</p>
+<p>第二天一早，她没有直接去学校，而是去了网吧，在门口的酒水售货机买了一瓶伏特加。之后才往学校的方向走去。计划很简单，尽可能违反校规，在当天被开除，名正言顺地离开。
+“成绩是我爸妈评判我的唯一标准，”她自言自语：”但是成绩只在学校存在，而我只需要离开学校，成绩二字自然就消失了。“</p>
+<p>下午大课间，她趴在走廊窗台上。两名高中部的男生在球场上把另一个初一男生推倒在地，一人戴鸭舌帽，一人穿着校队训练服，其中穿训练服的那人还指着倒地的男生大喊：”那么菜还好意思来练球？滚一边去！“随后两人对视，哈哈大笑。</p>
+<p>周围有一群人在围观，但没人敢出声。</p>
+<p>她背上包，冲下楼，大跨步走向那个球场——迅速绊倒戴鸭舌帽的，随后抓住那个穿训练服那人的后衣领，那人比林野高半个头，她脸上没有表现出一点畏惧，而是一脚踹上那人的膝盖窝，他扑腾一下跪在了地上，发出一声惨叫，她又一拳头打在了他的后脑勺，又听到一声惨叫，她放开那人，转身离开了。</p>
+<p>他膝盖流着血，呻吟着叫骂。</p>
+<p>大家都知道，那是教务主任的儿子，学校里的小霸王，横行霸道，没人敢惹。</p>
+<p>林野回头看了看倒地的两个男生，从包里拿出伏特加，拧开瓶盖，灌了两口，随后拧上盖子放回包里。同学们狐疑地看着她，议论纷纷：</p>
+<p>“她就是二班那个校花吗？不可能吧。”</p>
+<p>”听说她还会写代码……“</p>
+<p>“那个xxx不是喜欢她吗？现在尴尬了。”</p>
+<p>因为“长得好看，有气质”，她是整个初一年级同学公认的校花，给人的感觉就是“文静，有些高冷”，大家只知道她能连续做十个引体向上，一分钟能做六十个仰卧起坐，而她打人是第一次见——不是薅头发，不是扇耳光，而是彻底把一个壮汉撂倒在地上。</p>
+<p>教务主任怒气冲冲地走过来，同学们一哄而散，她叫住一人，问道：“谁干的？”</p>
+<p>那名同学说：“林野，我们都看到了。”</p>
+<p>主任有些着急：”你别开玩笑了，她怎么可能……“</p>
+<p>”没错，就是我干的。“远处传来林野的喊声：”你儿子真是个废物，连个小姑娘都打不过。“她坐在双杠上，一手扶在身后，一手拿着伏特加，说完后还抿了一口。</p>
+<p>”你手上拿的是什么？“老师厉声呵斥。</p>
+<p>林野举起瓶子，微微一笑：”伏特加啊。“她的语气非常自然，就像说”这是矿泉水“一样。她跳下双杠，向主任走去。</p>
+<p>主任愣在原地。</p>
+<p>她把瓶子凑到老师眼前，指着标签说道：”V-O-D-K-A，Vodka，四十度。“她拧开瓶盖，抿了一口，把瓶口凑到老师主任底下，一股酒精味飘进了主任的鼻孔。</p>
+<p>主任终于开口：”你跟我去趟办公室。“</p>
+<p>林野摆出一副不耐烦的姿态：”不就是开除嘛，别走流程了，我的时间很宝贵“。她把校服外套脱下来扔在地上，露出里面的印花T恤。</p>
+<p>她转身走向校门，从保安手里一把抢过校门遥控器，门开了一条缝，她侧身钻过去。保安在后面穷追不舍，她跑过街角，冲进地铁站，保安看着她消失在地铁入口，骂骂咧咧地回去了。</p>
+<p>几分钟后，保安还在喘着气，而校门口不远处，一辆白色桑塔纳急刹停下，车门弹开，林野的父母从车上走下来。母亲一见主任，连忙快步上前，脸上带着慌乱的笑：“李老师，不好意思……真是给您添麻烦了。”</p>
+<p>“林野今天在学校干了什么，她的班主任应该跟你们讲过了。“教务主任叹了口气：”唉，打架，喝酒，学校都是零容忍，这种情况，我们就只好按校规处理了。“</p>
+<p>父亲焦急地问：”她现在在哪里？“</p>
+<p>一旁的保安愤怒地吼道：”早就跑了！她跟个泥鳅一样，唰一下溜到地铁站去了！“</p>
+<p>”能不能……再给她一次机会吧？……她还小，不懂事，是我们没教好……“母亲央求道，泪水在眼眶里打转。</p>
+<p>”这不是一件冲动就能解释的事情。“主任摇头：”你们的女儿打了两个高年级的，此前和她没有任何交往的男生。其中一个孩子还被打出血了。“</p>
+<p>母亲感到难以置信，连忙说：“我一定让她给那两个孩子道歉。”</p>
+<p>“唉，没机会了。”主任继续说：“她的行为极其严重地干扰了学校的正常教学秩序，还有她上课睡觉，不写作业，顶撞老师……只能证明她不能在我们学校正常学习生活。”</p>
+<p>”你们学校是干什么吃的？事情到现在才通知我们，还把人放跑了？“父亲的表情僵住了，沉默了两秒，声音突然拔高，母亲的眼泪夺眶而出。</p>
+<p>主任递过一份开除通知书，有些不耐烦地说：“学校已经决定了，我还有事，二位请回吧。”</p>
+<p>此时，鹅公岩大桥上，一列地铁列车呼啸着冲出隧道，车厢里，阳光刺地乘客们睁不开眼，而林野，正靠在椅背上，耳机里是震耳的Hardbass，手上拿着半瓶冰可乐。她沉浸在音乐中，嘴里时不时蹦出两句rap。</p>
+<p>重庆西站的候车大厅里，人声像潮水一样起落。她站在一台自助售票机前，指尖沿着线路图的蓝色灯点缓慢滑动，从成都到昆明，再到贵阳——停住。</p>
+<p><strong>贵阳。</strong></p>
+<p>那是今年全国青少年创业大赛西南赛区的举办地。去年，这个比赛在成都举行，南坪中学派出去的小组冲进了前十，学校为此铺天盖地地刷横幅，生怕全重庆不知道。但大赛一结束，那几个同学的公司就像烟花一样熄灭了，三万元奖金和特许营业执照一起，消失在日常里。</p>
+<p>林野要去参加，只为了那张薄薄的营业执照。</p>
+<p>当然，还有一个更现实的理由——下一班去贵阳的车马上发车，而其他方向的票，要等上半个小时，她坐不住。</p>
+<p>她点了“确认购票”，取票口吐出一张热乎乎的火车票，一张绿皮车的硬座票。</p>
+<p>列车缓缓驶出站台，和她坐在一个同一排的是一家三口，父亲穿着短袖衬衫，看着财经新闻，母亲在用平板追剧，一个七八岁的男孩坐在母亲的腿上，好奇看了看林野的电脑屏幕，林野没理他。</p>
+<p>男孩突然问林野：”姐姐，你在打游戏吗？“</p>
+<p>她头也没抬：”写游戏。“</p>
+<p>男孩继续问：”写游戏是什么？“</p>
+<p>”就是把你玩的东西做出来。“她笑了一下。</p>
+<p>男孩父亲放下手机：“写游戏？你是学计算机的？”</p>
+<p>林野继续盯着屏幕：“算是吧。”</p>
+<p>“你多大了？”男孩父亲顺着话问道。</p>
+<p>”十四。“</p>
+<p>他感到有些不可置信：“你这么厉害的吗？”</p>
+<p>林野只是轻轻”嗯“了一声，合上电脑，从包里摸出一包泡椒凤爪，撕开包装咬了一口，看着窗外的景色不断后退。</p>
+<p>天色渐黑，乘务员推着小车走过，林野买了一桶泡面。</p>
+<p>泡面在桌上冒着热气，她从包里掏出那半瓶伏特加，打开瓶盖，抿了一小口。男孩的眼睛瞪得溜圆，父亲下意识愣了几秒：“你这是……喝酒啊？”</p>
+<p>她放下瓶子，吃了一口泡面，说道：“这你别管。”</p>
+<p>空气安静了几秒，男孩缩回座位，继续捧着杯子咕噜咕噜地喝橙汁。</p>
+<p>天完全黑了，车厢里响起广播，她把电脑重新用气泡膜包好，放回包里。窗外，城市的灯火正在靠近。不久，火车进站了，车门缓缓打开。</p>
+<p>她刚出站就直奔甲秀楼下的小吃街，把父母说“不健康”不让她碰的街边小吃——臭豆腐，炸串，淀粉肠，鸡翅，铁板鱿鱼吃了个遍，这是一种宣誓：”我自由了。”她坐在长凳上，一手拿着筷子，一手划动着手机——她正在把南坪中学所有人都拉黑删除。</p>
+<p>吃饱喝足后，她走进一家理发店，对理发师说：“我要染头发，白色。”</p>
+<p>理发师震惊：“不是妹妹，你还在上学吧……”</p>
+<p>“你不给我染我去对面那家了。”林野冷冷地说：“再剪个平刘海。”</p>
+<p>化学染料刺得她头皮生疼，她看着镜子里顶着锡箔纸的自己，拿出手机自拍一张，这张照片后来被贴到了项目日志，配文：“我不再是那该死的教育流水线上的一个产品了。”</p>
+<p>理发师走过来取掉了她头上的锡箔纸，解开了围兜，校花脸不复存在，取而代之的是一个装满梦想和叛逆的形象。</p>
+<p>那晚，《电波》新版本发布——只更新了一个内容，飓风的头发被改成了白色。</p>
+<p>买火车票，再加上吃小吃理发，总共花了三百。下一步，找一家可以包月，不贵，舒服的网吧。她走进了理发店楼上的网吧，走向前台，对网管说：“我要办月卡，普通区。“</p>
+<p>网管刷着小视频，头也没抬：”普通月卡499。”</p>
+<p>她拿出手机，扫了付款码，网管听到到账的提示音，漫不经心地把一张月卡丢在台子上。她抓过那张卡片，挑了个空座位坐下，插入U盘，熟悉的Godot界面出现在了屏幕上。</p>
+<p>她正在调配电箱的漏电效果，运行游戏，操作角色用斧头砍变电箱，但是并没有出现预期的效果，她正准备关闭窗口，突然背后传来一个声音：“卧槽，这不是电波吗？我怎么记得地图里面没有这个地方？”</p>
+<p>她转过头，对方是一个和她差不多大的女孩，染着粉色头发，眼影涂的像个动漫角色。</p>
+<p>林野有点不好意思：“呃……其实……这个游戏是我做的……”她下意识地关掉游戏窗口，露出代码编辑器。</p>
+<p>粉发女孩兴奋地跳起来，朝着网吧另一头喊：“小云！电波的作者就在这里！”</p>
+<p>她坐到林野旁边的椅子上，头发一甩，说道：“我是龙珠，在这个网吧住了快半年了，你写的游戏真的超好玩！呃……不过说真的，就是画质有点糟糕。”</p>
+<p>林野笑道：”感谢你的诚实……但我真的不会建模。“</p>
+<p>一个戴眼睛的女孩走了过来，拍了拍龙珠的肩，小声问龙珠：“就是她？”</p>
+<p>龙珠眼里闪着光：“不然呢？她超强的！”又转向林野：“她是我的朋友，小云，来的比我还早。”</p>
+<p>她脸上一副不可置信的样子：“你就是linwild？我以为你是西装领带坐办公室的老程序员！你他妈是来统治网吧的吧！”</p>
+<p>“失望了？”林野挑眉。</p>
+<p>“惊讶。“小云嘴角一勾。</p>
+<p>林野小声说：“我其实是逃出来的……”</p>
+<p>“欢迎新朋友，”小云说：“我刚刚提现了B站创作激励，今晚我请吃火锅。”</p>
+<p>三人去了一家离网吧不远的通宵火锅店，找了一个角落的桌子坐下。</p>
+<p>林野有些好奇：”你们现在有收入吗？“</p>
+<p>”打CS代练，塔科夫护航，能赚到生活费。“龙珠说：”就是最近有点玩腻了，跟她一起在B站上起了个Coser号，现在已经有万粉了。“</p>
+<p>”瞎说，“小云白了她一眼：”我B站号起飞的时候她还在打她的破CS呢。“</p>
+<p>龙珠没理她，转身对林野说：”再怎么也没你写代码厉害。“</p>
+<p>林野夹了一块毛肚：”厉害个屁，我都没回本呢！你们起码还能赚生活费。哦对了，你们B站号叫什么名字？“</p>
+<p>”Skyliner。“</p>
+<p>小云连忙解释：“Skyliner是我自己的号！”</p>
+<p>林野掏出手机，打开B站，打开首页的视频：“哦……我刷到过，你们是二次元吗？”</p>
+<p>龙珠答道：”小云是老二次元了，我就是来凑凑热闹。“</p>
+<p>”你们拍新视频的时候把我叫上，我也想来凑凑热闹。“林野说道。</p>
+<p>龙珠和小云顿时哈哈大笑，林野也跟着笑了起来。</p>
+<p>小云问林野：”你是从哪来的？“</p>
+<p>”重庆，今天刚到。“林野叹了口气：”唉，我爸妈只想让我好好把作业写完，考高分，然后考个好高中……“</p>
+<p>小云说：”怪不得，听口音就是外地来的。“</p>
+<p>龙珠放下筷子：”那你纯菜啊，我之前在观山湖一中，全市最好的学校，可是年级前五……“</p>
+<p>”学霸堕落到混网吧？“小云打断她，啧了一声，随后对林野说：“你爸妈还算可以理解，我爸妈完全不可理喻。我来自凯里农村，苗族，我爸天天跟我说家里没钱，让我去干活，一转头又给我哥买了台Switch。家里做饭洗碗买菜洗衣服全是我干，下了个原神玩玩，结果手机被我妈收了，真他妈受不了。”</p>
+<p>“你俩是逃出来的，我是被赶出来的。”龙珠有些尴尬地说：”从小家里对我要求就高到窒息，成绩必须全班第一，半年前迷上了打CS，就被扫地出门了。“</p>
+<p>”不开心的事都过去了，现在我们能自己养活自己，就算自由了。”林野拿出没喝完的伏特加：“干杯！“</p>
+<p>三人回到网吧，林野甚至没有碰键盘，倒在沙发上就睡着了——获得自由的第一晚。</p>
+<p>早上，没人叫她起床，一觉睡到11点。她慵懒地打开电脑，她离开家后虽然感到自由，但同样感到了压力，因为这个计划从开始就是“背水一战”。月底前必须出发行版，否则就只能回去接受父母的安排，再不能翻身。</p>
+<p>“按照开发日程，今天应该做购物长廊的NPC了。”她自言自语道。</p>
+<p>购物长廊是一个两层楼高的玻璃拱廊，即使在敌军的占领之下也保持着繁华，人群熙熙攘攘。这里的一家咖啡馆经常是游击队员和盟军特工的接头地点，而今天做的NPC就是那名盟军特工。她一如既往地弄得比例失调。</p>
+<p>小云走过来，看了看她的屏幕，冷笑道：“这是盟军特工，还是老大爷？”</p>
+<p>林野丢下笔，恼羞成怒：“那你行你上！”</p>
+<p>“让开，我来！”小云喊道，她坐在林野的座位上，拿起鼠标，五分钟后，一个栩栩如生的便衣特工形象就出现在了屏幕上：”我做coser之前还自学建模，在网上接单，你以为。“</p>
+<p>林野嘴硬：”那有本事你就一直干下去！“脸上一副不乐意，其实内心早就服得五体投地。</p>
+<p>小云却扑哧一声笑了：”总比在家给全家人洗袜子好，我可以帮你把你做的那堆垃圾重做一遍。“</p>
+<p>”林野，我趁你睡着把你的代码拷走了。“龙珠转过身：”配电箱bug帮你弄好了，昨天晚上放了一个土豪老板的鸽子，就为了帮你改bug。“</p>
+<p>林野震惊：”龙珠……你也会写代码？“</p>
+<p>龙珠站起身：”拜托，老子拿过CSP-J省二等奖的，你们真当我只是个混网吧的混混？“</p>
+<p>小云反驳：”你不就是吗？“</p>
+<p>龙珠懒得理她，对林野说：”以后简单的程序，乱七八糟的bug交给我就行，反正我打CS也打腻了。“</p>
+<p>小云说：”那么照这么说我们现在有一个共同的目标了？“</p>
+<p>林野愣了几秒才反应过来：”啊对，对。“</p>
+<p>龙珠问：”所以你为什么想要来贵阳？“</p>
+<p>”我其实是来参加创业大赛的，“林野说道：”而且来了也不打算走了。“</p>
+<p>项目从单打独斗变成了三人协作，原本计划一个月出的发行版，只用了十几天就成型，小云的技术解决了困扰林野最大的难题——建模。</p>
+<p>龙珠尝试了林野发明的游击队鸡尾酒，当场喝了两瓶矿泉水，此后条件反射地拒绝林野递过来的一切液体。</p>
+<p>6月28日，林野正在调发行版的最后一个脚本，龙珠吃着泡面，小云看着番。</p>
+<p>测试运行——成功，林野转向两人：”做完了。“</p>
+<p>两人停下手中的事情，走过来，龙珠说：”现在可以上线了吗？“</p>
+<p>林野说：”我这不在上传吗。“</p>
+<p>小云打趣道：”如果我们成功了，2022年6月28日这一天可以载入史册。“</p>
+<p>龙珠说：”那如果失败了，我们就去摆摊卖烤肠。“</p>
+<p>林野瞪了她一眼：”妈的，别瞎说。“</p>
+<p>游戏1.0版上架itch.io和TapTap，售价15元。从地图的一端到另一端需要走20分钟，主线剧情需要至少30个小时以上才能打完，还加入了局域网联机功能，玩家们可以在同一个局域网下一起猛攻。</p>
+<p>刚上线，itch的评论区就被刷爆了：</p>
+<p>”这游戏太上头了，值得一玩。“</p>
+<p>”linwild是何方神圣？“</p>
+<p>”Skyliner不是B站上的coser吗？“</p>
+<p>”现在的建模比demo好太多。“</p>
+<p>”这是今年最好的独立游戏，有着超棒的沉浸感，不接受反驳。“</p>
+<p>上线半小时后，林野刷新了网页——72份售出……她跳了起来，大喊：”我们成功了！“</p>
+<p>另外两人闻讯而来，三人抱在一起，笑声和尖叫声响彻整个网吧，旁边一名打LOL的大哥放下鼠标，问道：”你们成功了？“</p>
+<p>林野过于激动：”上线半小时卖了72份！“</p>
+<p>大哥继续看着屏幕，笑着说：”我这把打完去买第73份。“</p>
+<p>网吧里的其他人惊愕地看向她们所在的角落——大家都知道这三个女孩来网吧不打游戏，一个人还能看得出来在画画，另外两个人屏幕上永远是密密麻麻的字符和没有中文的界面。</p>
+<p>”那乘胜追击啊，写新版本！“龙珠喊道。</p>
+<p><strong>一星期后</strong></p>
+<p>”报名表填好了。”龙珠转向二人：“名字是我想的，叫自由之风。”</p>
+<p>林野一拍桌子：“你太他妈有才了！”</p>
+<p>小云白了她一眼：“不是，你起名字也不跟我们说一声，这名字有点太中二了吧。”</p>
+<p>“中二不是我们的风格嘛。”林野笑道。</p>
+<p>小云叹了口气：”好吧。“</p>
+<p>林野看了眼电脑屏幕，开口说道：“忘了告诉你们了，今天早上，销量破千了。”</p>
+<p>龙珠不可置信：“你跟我们说我们一周赚了一万五？”</p>
+<p>”什么一周赚一万五，“林野说：”这个项目是我从三月底就开始做的，demo的开发用了两个月，v1.0有了你们，一个月就搞完了。“</p>
+<p>”三个月。“龙珠掰指头算了一下：”那么平摊下来你一天能赚166块，我之前一天赚50顶天了。“</p>
+<p>”话说回来。“小云说：”那个比赛的规则是什么？“</p>
+<p>龙珠坐在电脑前，看了看比赛规则文档：”要提交一个商业计划书，我来写吧。“</p>
+<p>”行。“林野说。</p>
+<p>”参赛公司的表现具体评分如下。“龙珠读着文件：”参与度，创新性，销售额，展位布置……“</p>
+<p>林野打断她：“你别念经了，看看后面的活动流程。”</p>
+<hr>
+<p><em>活动流程</em></p>
+<p><em>10：00 参赛公司检录入场</em></p>
+<p><em>10：00-11：00 产品宣讲</em></p>
+<p><em>11：00-12：00 专家评审团打分</em></p>
+<p><em>13：30-14：00 展位布置</em></p>
+<p><em>14：00-17：30 公众销售</em></p>
+<p><em>17：30-18：00 颁奖仪式</em></p>
+<hr>
+<p>小云有点担忧的说：”我看别的参赛队伍都有指导老师，都是学校派出来的，我们能赢吗？“</p>
+<p>“没有指导老师不是劣势，是优势。”林野啧了一声：“我们可以彻底抛开精英创业的陈腐思想了。”</p>
+<p>“比如？”小云说。</p>
+<p>“往届的比赛，那些人都是要么西装，要么校服。”龙珠说道：“我们不这样。”</p>
+<p>小云佩服：“牛啊……”</p>
+<p><strong>比赛会场 贵阳国际生态会议中心</strong></p>
+<p>大厅里，参赛队伍陆续入场。各校的选手不是笔挺的西装就是整齐的校服，手里抱着商业计划书，和指导老师走在一起，神情端正，像是随时准备参加一场升旗仪式。主持人报到“自由之风工作室”时，全场齐刷刷地看向那三个女孩，空气凝固了几秒。</p>
+<p>飓风，默认主角——林野一头雪白的长发，扎着高马尾，墨镜反射着场馆的灯光，身穿白色T恤和浅灰色风衣，腰间别着一把模型手枪。</p>
+<p>鹰眼，盟军狙击手——龙珠头发染成了金色，一头齐肩短发，戴着钢盔，穿着战术背心和冲锋裤，军靴咚咚作响，背着一把一米多高的狙击枪。</p>
+<p>紫电，游击队队长——小云背着炸药包，戴着护目镜，深蓝色口罩和黑皮手套，身穿尼龙防刺服和黑色运动短裤，腰间别着刀套。</p>
+<p>主持人有点僵硬地笑着：“呃……请问你们是……”</p>
+<p>“自由之风工作室，”林野用游戏中飓风那样冷酷的语气说：“cos自己游戏里的角色。”</p>
+<p>三人走上台，摄像机扫过她们的脸，她们不约而同地摆出了游戏中的经典姿势，林野迅速用左手拔出手枪，扔到右手。龙珠慢慢取下狙击枪，侧身瞄准。小云拉出短刀，刀在手指上转了一圈。</p>
+<p>台下窃笑声和议论声此起彼伏：</p>
+<p>“她们是来砸场子的吧……”</p>
+<p>“这也太开放了吧，真当这里是漫展了？”</p>
+<p>“第一次见到在教育局举办的比赛上卖游戏的。”</p>
+<p>宣传片开始播放，紫电放下炸药包，轰地一声炸开了围墙，飓风立刻从墙后冲进来，举起手枪击倒两个守卫，沙袋后面的机枪突然开火，千钧一发之际，画面转到一百米外的草丛里——鹰眼扣动扳机，机枪兵倒地……</p>
+<p>台下的其他人，学生和指导老师逐渐安静下来。</p>
+<p>宣传片播放完毕，屏幕黑了下来，林野向前走一步，说道：“你们玩过的游戏，要么是剧情，要么是竞技，要么是生存。但《电波》不是。它是开放世界、超长剧情、通缉反制、搜打撤，还有——敌军上校在楼上架着狙等你。你敢不敢开第一枪？”</p>
+<p>”《电波》，TapTap和itch售价15元，线下特惠价10元，欢迎体验购买。“她继续说。</p>
+<p>三人鞠躬，下台，掌声雷动，评委开始打分。</p>
+<p>几分钟后，主持人报到：”重庆市南坪中学，绿云文化创意公司……“</p>
+<p>五名身穿校服的学生上台，队形整齐，仿佛在参加阅兵，而在他们中间——教务主任。林野坐在台下，摘下墨镜，缓缓向她招了招手。</p>
+<p>教务主任原本端着的笑容，在那一瞬间像玻璃一样出现细小裂纹。她眯起眼，盯着台下那个白发女孩看了好几秒，嘴角的弧度僵住，像是在努力回忆眼前这位“动漫人物”是谁，直到脑海里突然浮现出一个名字——</p>
+<p><strong>林野。</strong></p>
+<p>两人眼神对上的那一刻，林野挑了挑眉，眼神里充满着一句话：”惊不惊喜，意不意外？“</p>
+<p>然后林野扑哧一声笑了。</p>
+<p>自由之风的展位布置方案是林野设计的，那就是——没有方案，灵感来源于乔布斯设Apple Store的理念——创造一个让人想进来坐坐的地方。</p>
+<p>桌子上铺着令人舒适的米色桌布，桌前摆着塑料折叠椅，像是学校门口的早餐铺，桌面正中间摆着龙珠花了两天时间去她原来的朋友家求着借来三台电脑，加上林野的破电脑四台，放在桌上，全都运行着《电波》的试玩版。</p>
+<p>林野没有摆任何一个海报，甚至把展位自带的地毯都拆走扔在后台，她说：”展位的空间和外部空间自然衔接，摆着桌椅，会让人有一种’进来歇歇脚‘的冲动。“</p>
+<p>龙珠扶着额头看了一圈别的展位，那些展位布置地花里胡哨——亮闪闪的灯牌、铺天盖地的海报、背景墙印着大Logo，门口站着工作人员。她忍不住小声嘀咕：“：”你这未免有点太寒酸了吧……我们刚赚了一万五，你就这样搞？“</p>
+<p>”你信我，“林野说：”这样布置比那些花里胡哨的好一万倍。“</p>
+<p>比赛开始后的半小时，自由之风的展位已经被人围了三层，最里面的四台电脑前，玩家全神贯注地盯着屏幕，不时发出：”卧槽这枪法！“，“哎呀我被通缉了！’的惊叫。</p>
+<p>本来只是路过的观众，看着看着也忍不住凑进来：“这游戏叫什么名字啊？”</p>
+<p>”《电波》，十块钱。“林野一边回答，一边操作着打标机打印激活码。</p>
+<p>南坪中学的参赛队伍在教务主任的带领下，正往比赛主舞台走。几名穿着校服的学生抱着精装版的商业计划书，个个神情端正。  </p>
+<p>“注意形象，等下评委可是要看气质的……”教务主任说到一半，忽然被人群的喧闹声打断。</p>
+<p>“怎么这么多人挤在那儿？”一个学生忍不住踮起脚看，下一秒，愣住了。  </p>
+<p>“……好像是游戏试玩区吧。”主任漫不经心地说。</p>
+<p>他们顺着人潮缝隙看过去，只见展位中央，一头白发的女孩正在指导玩家在配电箱安装炸药，墨镜挂在额头，浅灰色风衣的下摆垂在椅子边，腰间那把模型手枪在灯光下闪着冷光。</p>
+<p>四台电脑前排着长龙，外围的观众把过道堵得死死的。</p>
+<p>教务主任盯了几秒，眉头越皱越深，嘴唇抿成一条直线：那副白发高马尾的背影，怎么看怎么眼熟。</p>
+<p>“李老师，那个人……是不是——”一个学生小声问。  </p>
+<p>“闭嘴，走你的路。”教务主任低声打断，却还是忍不住又看了一眼。</p>
+<p>只见那个白发女孩忽然摘下墨镜，朝着玩家笑了笑，笑容落在教务主任眼里，就像一记重拳。<br>他猛地别过头，对队伍里的学生说：“快走，别看了。”</p>
+<p>而南坪中学的几个学生已经认出来了，表情古怪地交换眼神：  </p>
+<p>“她不是被开除了吗？”  </p>
+<p>“谁知道啊……这场面，比我们展位人多十倍吧。”</p>
+<p>两个穿志愿者马甲的大学生走来，一人大声喊着：”不要拥挤，排队的在这边！“</p>
+<p>另一人看了几秒屏幕，凑到林野耳边：”等下我下班了来玩一把。“</p>
+<p>颁奖典礼开始，PPT上显示了评委团给出的评价：</p>
+<hr>
+<p>013号 <strong>自由之风工作室</strong> 评分和评语总结</p>
+<ul>
+<li><p><strong>创新性：10/10分</strong>《电波》游戏的玩法为首创，世界观独树一帜。</p>
+</li>
+<li><p><strong>参与度：5/5分</strong> 该组是青创赛成立以来第一个没有指导老师带队的参赛小组，所有开发工作全部由组员自主完成。</p>
+</li>
+<li><p><strong>销售额：10/10分</strong> 《电波》游戏在大会中共卖出379份，营业额为3790元，创下了会场销售额新高。</p>
+</li>
+<li><p><strong>展位布置：5/5分</strong> 该组的展位布置别出心裁，通过展位内外的自然连接和舒适的试玩环境，在大幅降低成本的同时吸引大量消费者前来试玩。</p>
+</li>
+<li><p><strong>精神面貌：5/5分</strong> 该组通过组员cos游戏角色的方式让消费者直观地感受到游戏的氛围。</p>
+</li>
+<li><p><strong>社会价值：4/5分</strong> 虽然《电波》的世界观带有一种对<strong>自由</strong>和<strong>反战</strong>的积极暗示，但是游戏产品对社会的贡献远远不及科创产品。</p>
+</li>
+</ul>
+<p><strong>总分：39/40分 第1名</strong></p>
+<hr>
+<p>会场的灯光从天花板缓缓扫下，聚焦在舞台中央。背景大屏上闪过各组的成绩，观众席间窃窃私语。</p>
+<p>“第一名——<strong>自由之风工作室</strong>！”主持人的声音像一发信号弹，引来全场掌声和几声惊呼。</p>
+<p>音乐响起，林野、龙珠、小云从座位上站起。她们依旧穿着比赛开始时的cos服——白发的飓风、高马尾甩出一个弧线；金发的鹰眼，背上的狙在灯下闪着寒光；深蓝口罩的紫电，手套扣得紧紧的。</p>
+<p>她们走向舞台的脚步并不快，像是走在一条她们早就知道会到达的路上。台下观众纷纷举起手机拍照录视频，闪光灯像是接连爆炸的礼花。</p>
+<p>南坪中学的队伍坐在左前方，学生们的视线像被磁铁吸住一样，死死盯着那三个身影。有人咽了口唾沫，小声说：“她真上台了……”<br>教务主任的手指在扶手上敲了两下，又停住，脸色平得像石头。</p>
+<p>主持人递过奖杯，龙珠接过，举过头顶，底下的掌声又高了一层。林野则拿到一张印着“¥100,000”的超大支票，冲着台下弯腰致谢。她的视线不动声色地掠过南坪中学的那一排座位——然后笑了，像是在说：我赢了。</p>
+<p>主持人请她们发言。林野上前一步，声音冷静得像游戏里的NPC：“谢谢评委的认可，自由之风的故事才刚刚开始。”</p>
+<p>走下舞台前，她突然从龙珠背上取下那把狙，单手抬起，假装瞄向观众席左侧——南坪中学的位置。  南坪的几个学生愣住了，半秒后反应过来，笑得不合时宜；教务主任的脸像被硬生生按进了一盆冷水里。</p>
+</article>
+</body>
+</html>
